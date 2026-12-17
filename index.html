@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paktia Restaurant — Authentic Afghan &amp; Traditional Pashtun Cuisine</title>
+  <meta
+    name="description"
+    content="Experience the warm hospitality and time-honored flavors of Paktia: slow-braised Kabuli Pulao, live oak charcoal kebabs, hand-pleated Mantoo, and traditional Private Majlis dining."
+  >
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <!-- Standalone Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ======================================================================
+       STICKY NAVIGATION BAR
+       ====================================================================== -->
+  <header id="navbar" class="navbar no-print">
+    <div class="container navbar-inner">
+      <!-- Brand Logo -->
+      <a href="#home" class="brand-logo" aria-label="Paktia Restaurant Home">
+        <svg class="brand-emblem" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="20" y="2.5" width="24.7" height="24.7" transform="rotate(45 20 2.5)" stroke="#D99B26" stroke-width="1.4" fill="#9E2A2B" fill-opacity="0.22" />
+          <rect x="7.6" y="7.6" width="24.8" height="24.8" stroke="#D99B26" stroke-width="1.2" stroke-opacity="0.7" />
+          <path d="M20 11L25.5 20L20 29L14.5 20L20 11Z" fill="#D99B26" fill-opacity="0.92" />
+          <circle cx="20" cy="20" r="2.2" fill="#1C1C1E" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">PAKTIA</span>
+          <span class="brand-sub">Restaurant</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Primary Navigation" class="nav-links">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#reservations" class="nav-link">Reservations</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Actions -->
+      <div class="nav-actions">
+        <button id="open-cart-btn" type="button" class="cart-btn" aria-label="Open order cart">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+            <path d="M3 6h18"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span class="cart-btn-label">Order</span>
+          <span id="nav-cart-count" class="cart-badge tabular-nums">0</span>
+        </button>
+
+        <a href="#reservations" class="btn btn-primary nav-book-btn">Book a Table</a>
+
+        <button id="open-mobile-nav" type="button" class="mobile-menu-btn" aria-label="Open navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" x2="20" y1="12" y2="12"/>
+            <line x1="4" x2="20" y1="6" y2="6"/>
+            <line x1="4" x2="20" y1="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-nav-backdrop" class="drawer-backdrop no-print"></div>
+  <aside id="mobile-nav-drawer" class="mobile-drawer no-print" aria-label="Mobile Navigation">
+    <div>
+      <div class="mobile-drawer-header">
+        <div class="brand-logo">
+          <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="20" y="2.5" width="24.7" height="24.7" transform="rotate(45 20 2.5)" stroke="#D99B26" stroke-width="1.4" fill="#9E2A2B" fill-opacity="0.22" />
+            <rect x="7.6" y="7.6" width="24.8" height="24.8" stroke="#D99B26" stroke-width="1.2" stroke-opacity="0.7" />
+            <path d="M20 11L25.5 20L20 29L14.5 20L20 11Z" fill="#D99B26" fill-opacity="0.92" />
+            <circle cx="20" cy="20" r="2.2" fill="#1C1C1E" />
+          </svg>
+          <div class="brand-text">
+            <span class="brand-name" style="font-size:1.05rem;">PAKTIA</span>
+            <span class="brand-sub" style="font-size:0.56rem;">Restaurant</span>
+          </div>
+        </div>
+        <button id="close-mobile-nav" type="button" class="icon-btn-dark" aria-label="Close navigation menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <nav class="mobile-nav-links">
+        <a href="#home" class="mobile-nav-link">Home</a>
+        <a href="#menu" class="mobile-nav-link">Menu</a>
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#gallery" class="mobile-nav-link">Gallery</a>
+        <a href="#reservations" class="mobile-nav-link">Reservations</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+      </nav>
+    </div>
+
+    <div class="mobile-drawer-footer">
+      <button id="mobile-open-cart" type="button" class="btn mobile-cart-outline">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+          <path d="M3 6h18"/>
+          <path d="M16 10a4 4 0 0 1-8 0"/>
+        </svg>
+        <span>View Order Cart (<span id="mobile-cart-count" class="tabular-nums">0</span>)</span>
+      </button>
+      <a href="#reservations" class="btn btn-primary mobile-nav-book" style="width:100%; padding:0.78rem;">Book a Table</a>
+    </div>
+  </aside>
+
+  <main>
+    <!-- ======================================================================
+         HERO SECTION
+         ====================================================================== -->
+    <section id="home" class="hero">
+      <div class="hero-bg">
+        <img
+          src="public/images/hero-feast.jpg"
+          alt="Opulent traditional Afghan feast with Kabuli Pulao, charcoal lamb skewers, warm naan, and chutneys"
+        >
+        <div class="hero-scrim-1"></div>
+        <div class="hero-scrim-2"></div>
+        <div class="hero-vignette"></div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-eyebrow reveal is-visible">
+          <span class="hero-eyebrow-line"></span>
+          <span class="hero-eyebrow-text">Traditional Afghan &amp; Pashtun Kitchen</span>
+          <span class="hero-eyebrow-line"></span>
+        </div>
+
+        <h1 class="hero-title reveal is-visible">
+          Authentic Flavors of Paktia,
+          <em>Served with Warmth</em>
+        </h1>
+
+        <p class="hero-subtitle reveal is-visible">
+          From 14-hour braised Kabuli Pulao and hand-pleated Mantoo to smoky lamb
+          tikka straight off live oak charcoal—gather around our table for the
+          generous spirit of Pashtun hospitality.
+        </p>
+
+        <div class="hero-cta-group reveal is-visible">
+          <a href="#menu" class="btn btn-primary btn-hero-primary">Explore Menu</a>
+          <a href="#reservations" class="btn btn-hero-outline">Reserve a Table</a>
+        </div>
+
+        <div class="hero-trust-strip reveal is-visible">
+          <div class="trust-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>
+            </svg>
+            <span>100% Certified Zabiha Halal</span>
+          </div>
+          <div class="trust-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>
+            </svg>
+            <span>Live Oak Charcoal Grill</span>
+          </div>
+          <div class="trust-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/>
+            </svg>
+            <span>Family Hall &amp; Private Majlis</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#menu" class="scroll-indicator" aria-label="Scroll to Menu">
+        <span>Discover</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 5v14"/><path d="m19 12-7 7-7-7"/>
+        </svg>
+      </a>
+    </section>
+
+    <!-- ======================================================================
+         INTERACTIVE MENU SECTION
+         ====================================================================== -->
+    <section id="menu" class="section section-cream">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">From Our Tandoor &amp; Hearth</span>
+          <h2 class="section-title">The Paktia Kitchen Menu</h2>
+          <div class="geometric-divider" aria-hidden="true">
+            <span class="divider-line"></span>
+            <svg width="32" height="16" viewBox="0 0 32 16" fill="none">
+              <path d="M16 1L22 8L16 15L10 8L16 1Z" stroke="#9E2A2B" stroke-width="1.2"/>
+              <path d="M16 4.5L19 8L16 11.5L13 8L16 4.5Z" fill="#9E2A2B" fill-opacity="0.85"/>
+              <circle cx="4" cy="8" r="1.4" fill="#D99B26"/>
+              <circle cx="28" cy="8" r="1.4" fill="#D99B26"/>
+            </svg>
+            <span class="divider-line"></span>
+          </div>
+          <p class="section-desc">
+            Every dish is prepared daily using freshly ground Afghan spices,
+            100% Zabiha halal meats, aged basmati rice, and live oak embers.
+            Order online for pickup or delivery straight to your table.
+          </p>
+        </div>
+
+        <!-- Category Tabs & Search Toolbar -->
+        <div class="menu-controls">
+          <div id="category-tabs" class="category-tabs no-scrollbar" role="tablist" aria-label="Menu Categories"></div>
+
+          <div class="menu-toolbar">
+            <div class="search-box">
+              <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+              </svg>
+              <input
+                id="menu-search"
+                type="text"
+                class="search-input"
+                placeholder="Search Kabuli, Mantoo, Chapli..."
+                aria-label="Search menu dishes"
+              >
+              <button id="menu-search-clear" type="button" class="search-clear hidden" aria-label="Clear search">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+                </svg>
+              </button>
+            </div>
+
+            <div class="filter-pills">
+              <button id="filter-signature" type="button" class="filter-pill">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/>
+                </svg>
+                Chef&apos;s Signature
+              </button>
+
+              <button id="filter-vegetarian" type="button" class="filter-pill">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+                  <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+                </svg>
+                Vegetarian
+              </button>
+
+              <span id="dish-count-label" class="dish-count tabular-nums">Showing 16 dishes</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category Subtitle Banner -->
+        <div id="category-banner" class="category-banner hidden">
+          <span id="category-banner-title" class="category-banner-title"></span>
+          <button id="view-full-menu-btn" type="button" class="link-btn">View full menu</button>
+        </div>
+
+        <!-- Dynamic Menu Grid -->
+        <div id="menu-grid" class="menu-grid"></div>
+
+        <!-- Empty State -->
+        <div id="empty-menu-state" class="empty-menu-state hidden">
+          <h3>No dishes matched your filter</h3>
+          <p>Try clearing your search or choosing another category to explore our traditional kitchen.</p>
+          <button id="reset-filters-btn" type="button" class="btn btn-primary" style="margin-top:1.25rem;">Reset Filters</button>
+        </div>
+
+        <!-- Quick View Order Strip -->
+        <div id="review-order-strip" class="review-order-strip hidden">
+          <button id="strip-open-cart-btn" type="button" class="btn btn-dark">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+              <path d="M3 6h18"/>
+              <path d="M16 10a4 4 0 0 1-8 0"/>
+            </svg>
+            <span>Review Your Order (<span id="strip-cart-count" class="tabular-nums">0</span> items)</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         ABOUT PAKTIA RESTAURANT
+         ====================================================================== -->
+    <section id="about" class="section about-section paktia-pattern-dark">
+      <div class="ambient-glow glow-amber" aria-hidden="true"></div>
+      <div class="ambient-glow glow-crimson" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="about-grid">
+          <!-- Layered Photography -->
+          <div class="about-media reveal">
+            <div class="about-main-photo">
+              <img
+                src="public/images/dining-majlis.jpg"
+                alt="Paktia Restaurant Private Majlis dining lounge with hand-woven Afghan rugs and warm brass lanterns"
+              >
+            </div>
+
+            <div class="about-inset-photo">
+              <img
+                src="public/images/kabuli-pulao.jpg"
+                alt="Slow-braised Signature Kabuli Pulao served in hammered copper"
+              >
+            </div>
+
+            <div class="heritage-badge">
+              <span class="heritage-year tabular-nums">1998</span>
+              <span class="heritage-label">Family Tradition</span>
+            </div>
+          </div>
+
+          <!-- Story Copy -->
+          <div class="about-copy reveal">
+            <span class="section-eyebrow light">Our Heritage &amp; Story</span>
+            <h2 class="section-title light">
+              Where Highland Tradition Meets <em>Modern Warmth</em>
+            </h2>
+            <div class="geometric-divider tone-dark align-start" aria-hidden="true">
+              <span class="divider-line"></span>
+              <svg width="32" height="16" viewBox="0 0 32 16" fill="none">
+                <path d="M16 1L22 8L16 15L10 8L16 1Z" stroke="#D99B26" stroke-width="1.2"/>
+                <path d="M16 4.5L19 8L16 11.5L13 8L16 4.5Z" fill="#D99B26" fill-opacity="0.85"/>
+                <circle cx="4" cy="8" r="1.4" fill="#D99B26"/>
+                <circle cx="28" cy="8" r="1.4" fill="#D99B26"/>
+              </svg>
+              <span class="divider-line"></span>
+            </div>
+
+            <p>
+              Named after the proud eastern province of Afghanistan,
+              <strong style="color:#FAF6F0;">Paktia Restaurant</strong> was born
+              from our family&apos;s reverence for
+              <em style="color:#E8B85B;">Melmastia</em>—the timeless Pashtun
+              code of boundless hospitality. From the valleys of Gardez to our
+              contemporary dining room, our table is built on generosity,
+              patience, and fire.
+            </p>
+            <p>
+              Every morning our kitchen lights the oak charcoal pit and clay
+              tandoor. Lamb shanks braise slowly in copper kettles until they
+              surrender effortlessly over fragrant saffron basmati, while
+              delicate Bolani and hand-pleated Mantoo are crafted to order just
+              as our grandmothers taught us.
+            </p>
+
+            <div class="pillars-grid">
+              <div class="pillar-card">
+                <div class="pillar-head">
+                  <div class="pillar-icon">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/>
+                      <path d="m9 12 2 2 4-4"/>
+                    </svg>
+                  </div>
+                  <h3>100% Zabiha Halal</h3>
+                </div>
+                <p>Pasture-raised lamb, beef, and heritage poultry sourced exclusively from trusted halal farms.</p>
+              </div>
+
+              <div class="pillar-card">
+                <div class="pillar-head">
+                  <div class="pillar-icon">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>
+                    </svg>
+                  </div>
+                  <h3>Live Oak Charcoal</h3>
+                </div>
+                <p>Every skewer is flame-seared over glowing natural hardwood embers for authentic Paktia aroma.</p>
+              </div>
+
+              <div class="pillar-card">
+                <div class="pillar-head">
+                  <div class="pillar-icon">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="m16 2-2.3 2.3a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0L22 8"/>
+                      <path d="M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0L15 15Zm0 0 7 7"/>
+                      <path d="m2.1 21.8 6.4-6.3"/>
+                      <path d="m19 5-7 7"/>
+                    </svg>
+                  </div>
+                  <h3>Heirloom Recipes</h3>
+                </div>
+                <p>Hand-pleated Mantoo, clay-oven naan, and spice blends toasted and ground fresh each morning.</p>
+              </div>
+
+              <div class="pillar-card">
+                <div class="pillar-head">
+                  <div class="pillar-icon">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+                    </svg>
+                  </div>
+                  <h3>Melmastia Hospitality</h3>
+                </div>
+                <p>In Pashtun tradition, every guest is honored as family—welcomed with hot Kahwa and generous plates.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Highlight Stats Ribbon -->
+        <div class="stats-ribbon reveal">
+          <div>
+            <div class="stat-value tabular-nums">14 hrs</div>
+            <div class="stat-label">Slow-Braised Lamb Shank</div>
+          </div>
+          <div>
+            <div class="stat-value tabular-nums">100%</div>
+            <div class="stat-label">Certified Zabiha Halal</div>
+          </div>
+          <div>
+            <div class="stat-value tabular-nums">4.9 ★</div>
+            <div class="stat-label">Guest Dining Rating</div>
+          </div>
+          <div>
+            <div class="stat-value tabular-nums">30+</div>
+            <div class="stat-label">Private Majlis Capacity</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         PHOTO GALLERY & CUSTOMER REVIEWS
+         ====================================================================== -->
+    <section id="gallery" class="section section-cream">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Culinary Artistry &amp; Ambiance</span>
+          <h2 class="section-title">Inside Paktia Restaurant</h2>
+          <div class="geometric-divider" aria-hidden="true">
+            <span class="divider-line"></span>
+            <svg width="32" height="16" viewBox="0 0 32 16" fill="none">
+              <path d="M16 1L22 8L16 15L10 8L16 1Z" stroke="#9E2A2B" stroke-width="1.2"/>
+              <path d="M16 4.5L19 8L16 11.5L13 8L16 4.5Z" fill="#9E2A2B" fill-opacity="0.85"/>
+              <circle cx="4" cy="8" r="1.4" fill="#D99B26"/>
+              <circle cx="28" cy="8" r="1.4" fill="#D99B26"/>
+            </svg>
+            <span class="divider-line"></span>
+          </div>
+          <p class="section-desc">
+            A glimpse at our hand-woven Private Majlis, sizzling live-fire
+            skewers, copper-pot pulao, and candlelit evenings shared with family.
+          </p>
+        </div>
+
+        <!-- Bento Gallery Grid -->
+        <div id="gallery-grid" class="gallery-grid"></div>
+
+        <!-- Customer Reviews -->
+        <div class="reviews-wrap">
+          <div class="reviews-header">
+            <div>
+              <span class="section-eyebrow">Guest Voices</span>
+              <h2 class="section-title" style="font-size:clamp(1.75rem,3vw,2.4rem);">Five-Star Hospitality Reviews</h2>
+              <div class="rating-summary">
+                <div class="stars-row" aria-label="5 out of 5 stars">
+                  <svg class="star-icon filled" width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg class="star-icon filled" width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg class="star-icon filled" width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg class="star-icon filled" width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg class="star-icon filled" width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <strong style="color:#1C1C1E;" class="tabular-nums">4.9 / 5.0</strong>
+                <span>· Based on <span id="review-total-count" class="tabular-nums">346</span>+ dining reviews</span>
+              </div>
+            </div>
+
+            <button id="open-review-modal" type="button" class="btn btn-outline-dark">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9E2A2B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                <path d="M12 7v6"/><path d="M9 10h6"/>
+              </svg>
+              Share Your Experience
+            </button>
+          </div>
+
+          <div id="reviews-grid" class="reviews-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         TABLE RESERVATIONS SECTION
+         ====================================================================== -->
+    <section id="reservations" class="section section-sand">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Reserve Your Table</span>
+          <h2 class="section-title">Gather Around Our Table</h2>
+          <div class="geometric-divider" aria-hidden="true">
+            <span class="divider-line"></span>
+            <svg width="32" height="16" viewBox="0 0 32 16" fill="none">
+              <path d="M16 1L22 8L16 15L10 8L16 1Z" stroke="#9E2A2B" stroke-width="1.2"/>
+              <path d="M16 4.5L19 8L16 11.5L13 8L16 4.5Z" fill="#9E2A2B" fill-opacity="0.85"/>
+              <circle cx="4" cy="8" r="1.4" fill="#D99B26"/>
+              <circle cx="28" cy="8" r="1.4" fill="#D99B26"/>
+            </svg>
+            <span class="divider-line"></span>
+          </div>
+          <p class="section-desc">
+            Whether planning an intimate candlelit dinner, a lively weekend
+            family feast, or a traditional Private Majlis celebration, our hosts
+            await your arrival.
+          </p>
+          <button id="open-lookup-modal" type="button" class="lookup-trigger">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+            </svg>
+            Already have a confirmation code? Look up your reservation
+          </button>
+        </div>
+
+        <div class="reservation-grid">
+          <!-- Left Visual Aside -->
+          <div class="reservation-aside reveal">
+            <div class="reservation-aside-photo">
+              <img src="public/images/dining-majlis.jpg" alt="Traditional Paktia Private Majlis cushioned seating">
+              <div class="reservation-aside-caption">
+                <span class="aside-eyebrow">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/>
+                  </svg>
+                  Evening Dining &amp; Banquets
+                </span>
+                <h3>Three Distinct Dining Settings</h3>
+              </div>
+            </div>
+
+            <div class="reservation-aside-body">
+              <div id="seating-overview-list" class="seating-overview-list"></div>
+              <div class="aside-note">
+                For private events over 20 guests or whole-lamb Kabuli feasts,
+                note your request on the form or call our host desk directly at
+                <a href="tel:+17035550194">(703) 555-0194</a>.
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Booking Form Card -->
+          <div class="reservation-card reveal">
+            <!-- Form View -->
+            <form id="reservation-form" class="form-stack" novalidate>
+              <div>
+                <h3 class="form-title">Book Your Table</h3>
+                <p class="form-subtitle">Instant confirmation · No deposit required</p>
+              </div>
+
+              <div id="res-error-alert" class="alert-error hidden" role="alert"></div>
+
+              <div class="form-grid-2">
+                <div>
+                  <label for="res-name" class="field-label">Full Name *</label>
+                  <div class="input-wrap">
+                    <svg class="field-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+                    </svg>
+                    <input id="res-name" type="text" class="field-input has-icon" placeholder="Ahmad Shah" required>
+                  </div>
+                  <p id="err-res-name" class="field-error hidden"></p>
+                </div>
+
+                <div>
+                  <label for="res-phone" class="field-label">Phone Number *</label>
+                  <div class="input-wrap">
+                    <svg class="field-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                    <input id="res-phone" type="tel" class="field-input has-icon" placeholder="(703) 555-0123" required>
+                  </div>
+                  <p id="err-res-phone" class="field-error hidden"></p>
+                </div>
+              </div>
+
+              <div class="form-grid-3">
+                <div>
+                  <label for="res-date" class="field-label">Date *</label>
+                  <div class="input-wrap">
+                    <svg class="field-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/>
+                    </svg>
+                    <input id="res-date" type="date" class="field-input has-icon tabular-nums" required>
+                  </div>
+                  <p id="err-res-date" class="field-error hidden"></p>
+                </div>
+
+                <div>
+                  <label for="res-time" class="field-label">Time Slot *</label>
+                  <div class="input-wrap">
+                    <svg class="field-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+                    </svg>
+                    <select id="res-time" class="field-input has-icon tabular-nums"></select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="res-guests" class="field-label">Guests (1–20+)</label>
+                  <div class="input-wrap">
+                    <svg class="field-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                    </svg>
+                    <select id="res-guests" class="field-input has-icon tabular-nums"></select>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <span class="field-label">Seating Preference</span>
+                <div id="seating-selector" class="seating-selector"></div>
+              </div>
+
+              <div>
+                <label for="res-notes" class="field-label">Special Requests (Optional)</label>
+                <textarea
+                  id="res-notes"
+                  rows="3"
+                  class="field-input"
+                  placeholder="Birthday celebration, high chair needed, dietary allergies, or pre-ordering Kabuli lamb shank..."
+                ></textarea>
+              </div>
+
+              <button id="res-submit-btn" type="submit" class="btn btn-primary" style="width:100%; padding:0.9rem; font-size:0.95rem;">
+                Confirm Reservation
+              </button>
+            </form>
+
+            <!-- Instant Confirmation View -->
+            <div id="reservation-confirmed" class="confirmed-box hidden">
+              <div class="confirmed-circle">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/>
+                </svg>
+              </div>
+              <span class="section-eyebrow">Reservation Confirmed</span>
+              <h3 class="form-title" style="font-size:1.9rem; margin-top:0.35rem;">We Look Forward to Welcoming You</h3>
+              <p class="section-desc" style="max-width:26rem; margin-top:0.45rem;">
+                Your table has been reserved in our hospitality ledger. Keep your
+                confirmation code handy when you arrive.
+              </p>
+
+              <div id="confirmed-receipt-content" class="confirmed-receipt"></div>
+
+              <button id="new-reservation-btn" type="button" class="btn btn-dark" style="margin-top:1.75rem; padding:0.8rem 1.8rem;">
+                Make Another Reservation
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       LOCATION, HOURS & FOOTER
+       ====================================================================== -->
+  <footer id="contact" class="site-footer no-print">
+    <div class="container">
+      <div class="footer-top-grid">
+        <!-- Map Card -->
+        <div class="map-card">
+          <svg class="map-svg" viewBox="0 0 800 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="800" height="420" fill="#1C1C1E"/>
+            <g stroke="#2F2C28" stroke-width="2">
+              <line x1="0" y1="70" x2="800" y2="70"/>
+              <line x1="0" y1="150" x2="800" y2="150"/>
+              <line x1="0" y1="240" x2="800" y2="240"/>
+              <line x1="0" y1="330" x2="800" y2="330"/>
+              <line x1="110" y1="0" x2="110" y2="420"/>
+              <line x1="250" y1="0" x2="250" y2="420"/>
+              <line x1="410" y1="0" x2="410" y2="420"/>
+              <line x1="570" y1="0" x2="570" y2="420"/>
+              <line x1="700" y1="0" x2="700" y2="420"/>
+            </g>
+            <path d="M -20 265 Q 240 230 420 205 T 820 135" stroke="#D99B26" stroke-opacity="0.45" stroke-width="7" fill="none"/>
+            <path d="M 285 -20 Q 345 140 400 210 T 515 440" stroke="#9E2A2B" stroke-opacity="0.55" stroke-width="6" fill="none"/>
+            <rect x="130" y="90" width="95" height="42" rx="4" fill="#252220"/>
+            <rect x="440" y="88" width="110" height="45" rx="4" fill="#252220"/>
+            <rect x="130" y="270" width="105" height="44" rx="4" fill="#252220"/>
+            <rect x="455" y="255" width="95" height="58" rx="4" fill="#252220"/>
+            <text x="118" y="236" fill="#A89F91" font-size="12" font-family="sans-serif">Heritage Blvd</text>
+            <text x="530" y="182" fill="#A89F91" font-size="12" font-family="sans-serif">Tysons Pkwy</text>
+          </svg>
+
+          <div class="map-pin-wrap">
+            <div class="map-label-box">
+              <div class="map-label-title">PAKTIA RESTAURANT</div>
+              <div class="map-label-sub">Free Valet &amp; Courtyard Parking</div>
+            </div>
+            <div class="map-pin">
+              <span class="map-pin-pulse"></span>
+              <span class="map-pin-dot">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>
+                </svg>
+              </span>
+            </div>
+          </div>
+
+          <div class="map-bar">
+            <div>
+              <strong style="color:#FAF6F0;">4820 Heritage Boulevard, Suite 104</strong>, Tysons Corner, Vienna, VA 22182
+            </div>
+            <div class="map-bar-actions">
+              <button id="copy-address-btn" type="button" class="btn btn-copy-addr">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+                </svg>
+                <span>Copy</span>
+              </button>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Tysons+Corner+Vienna+VA+22182"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-gold"
+                style="padding:0.4rem 0.9rem; font-size:0.75rem;"
+              >
+                Directions
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hours & Contact Card -->
+        <div class="hours-card">
+          <div>
+            <span class="section-eyebrow light">Visit &amp; Connect</span>
+            <h2>Location &amp; Hours</h2>
+
+            <div class="contact-list">
+              <div class="contact-row">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>
+                </svg>
+                <div>
+                  <div class="contact-row-title">Address</div>
+                  <div class="contact-row-text">
+                    4820 Heritage Boulevard, Suite 104<br>
+                    Tysons Corner, Vienna, VA 22182
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+                </svg>
+                <div style="width:100%;">
+                  <div class="contact-row-title" style="margin-bottom:0.3rem;">Opening Hours</div>
+                  <div class="hours-row"><span>Mon – Thu</span><span class="tabular-nums">11:30 AM – 10:00 PM</span></div>
+                  <div class="hours-row"><span>Fri – Sat</span><span class="tabular-nums">11:30 AM – 11:00 PM</span></div>
+                  <div class="hours-row"><span>Sunday</span><span class="tabular-nums">12:00 PM – 9:30 PM</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-cta-grid">
+            <a href="tel:+17035550194" class="btn btn-primary" style="padding:0.75rem 1rem;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span>(703) 555-0194</span>
+            </a>
+            <a
+              href="https://wa.me/17035550194?text=Hello%20Paktia%20Restaurant%2C%20I%20would%20like%20to%20inquire%20about%20a%20table%20or%20catering."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp"
+              style="padding:0.75rem 1rem;"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>
+              </svg>
+              <span>WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lower Footer Links -->
+      <div class="footer-lower">
+        <div class="footer-brand-col">
+          <a href="#home" class="brand-logo">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="20" y="2.5" width="24.7" height="24.7" transform="rotate(45 20 2.5)" stroke="#D99B26" stroke-width="1.4" fill="#9E2A2B" fill-opacity="0.22" />
+              <rect x="7.6" y="7.6" width="24.8" height="24.8" stroke="#D99B26" stroke-width="1.2" stroke-opacity="0.7" />
+              <path d="M20 11L25.5 20L20 29L14.5 20L20 11Z" fill="#D99B26" fill-opacity="0.92" />
+              <circle cx="20" cy="20" r="2.2" fill="#1C1C1E" />
+            </svg>
+            <div class="brand-text">
+              <span class="brand-name">PAKTIA</span>
+              <span class="brand-sub">Restaurant</span>
+            </div>
+          </a>
+          <p class="footer-brand-desc">
+            Celebrating the culinary heritage of eastern Afghanistan with honest
+            halal ingredients, glowing oak embers, and the timeless warmth of
+            Pashtun hospitality.
+          </p>
+        </div>
+
+        <div class="footer-nav-col">
+          <h3 class="footer-col-heading">Quick Navigation</h3>
+          <ul class="footer-quick-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Full Menu</a></li>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reservations">Reservations</a></li>
+            <li><a href="#contact">Contact &amp; Map</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-social-col">
+          <h3 class="footer-col-heading">Follow Our Hearth</h3>
+          <div class="social-row">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="Paktia Restaurant Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
+              </svg>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="Paktia Restaurant Facebook">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+            </a>
+            <a href="mailto:hospitality@paktiarestaurant.com" class="social-circle" aria-label="Email Paktia Restaurant">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+            </a>
+          </div>
+          <a href="mailto:hospitality@paktiarestaurant.com" class="footer-email">hospitality@paktiarestaurant.com</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="copyright-year">2026</span> Paktia Restaurant. All rights reserved.</p>
+        <p>Authentic Afghan &amp; Pashtun Cuisine · 100% Zabiha Halal</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       TOAST NOTIFICATION
+       ====================================================================== -->
+  <div id="cart-toast" class="cart-toast no-print" role="status" aria-live="polite">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/>
+    </svg>
+    <div class="cart-toast-text">
+      <strong id="toast-item-title">Dish</strong>
+      <span>Added to your order</span>
+    </div>
+    <button id="toast-view-cart" type="button" class="btn btn-primary" style="padding:0.38rem 0.85rem; font-size:0.7rem;">View Cart</button>
+  </div>
+
+  <!-- ======================================================================
+       SLIDE-OUT SHOPPING CART DRAWER
+       ====================================================================== -->
+  <div id="cart-backdrop" class="drawer-backdrop no-print"></div>
+  <aside id="cart-drawer" class="cart-drawer no-print" role="dialog" aria-modal="true" aria-label="Online Order Cart">
+    <div class="cart-drawer-header">
+      <div class="cart-header-info">
+        <div class="cart-header-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+            <path d="M3 6h18"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+        </div>
+        <div>
+          <h2>Your Order</h2>
+          <p><span id="drawer-cart-count" class="tabular-nums">0 items</span> · Fresh from Paktia Kitchen</p>
+        </div>
+      </div>
+      <button id="close-cart-btn" type="button" class="icon-btn-dark" aria-label="Close cart drawer">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="fulfillment-bar">
+      <div class="fulfillment-toggle">
+        <button id="fulfill-pickup" type="button" class="fulfillment-btn active">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/>
+            <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/>
+            <path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/>
+            <path d="M2 7h20"/>
+          </svg>
+          Pickup (25–35m)
+        </button>
+        <button id="fulfill-delivery" type="button" class="fulfillment-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/>
+            <path d="M15 18H9"/>
+            <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/>
+            <circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/>
+          </svg>
+          Delivery (45–55m)
+        </button>
+      </div>
+
+      <div id="free-delivery-wrap" class="free-delivery-wrap hidden">
+        <div class="free-delivery-meta">
+          <span id="free-delivery-text"></span>
+          <span id="free-delivery-pct" class="tabular-nums">0%</span>
+        </div>
+        <div class="progress-track">
+          <div id="free-delivery-bar" class="progress-fill" style="width:0%;"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cart-drawer-body">
+      <!-- Empty Cart View -->
+      <div id="cart-empty-view" class="cart-empty">
+        <div class="cart-empty-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+            <path d="M3 6h18"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+        </div>
+        <h3>Your basket is empty</h3>
+        <p>Explore our Kabuli Pulao, sizzling charcoal kebabs, and hand-pleated Mantoo to begin your order.</p>
+        <a id="empty-browse-link" href="#menu" class="btn btn-primary" style="margin-top:1.5rem;">Browse Menu</a>
+      </div>
+
+      <!-- Cart Items View -->
+      <div id="cart-items-list" class="cart-items-list hidden"></div>
+
+      <!-- Checkout Form View -->
+      <form id="checkout-form" class="form-stack hidden" novalidate>
+        <button id="back-to-cart-btn" type="button" class="link-btn" style="text-align:left;">← Back to Cart Items</button>
+        <h3 class="form-title" style="font-size:1.3rem;">Guest Contact Details</h3>
+        <div id="checkout-error" class="alert-error hidden" role="alert"></div>
+
+        <div>
+          <label for="order-name" class="field-label">Full Name *</label>
+          <input id="order-name" type="text" class="field-input" placeholder="e.g., Maryam Rahimi" required>
+        </div>
+
+        <div>
+          <label for="order-phone" class="field-label">Phone Number *</label>
+          <input id="order-phone" type="tel" class="field-input" placeholder="(703) 555-0199" required>
+        </div>
+
+        <div id="delivery-address-group" class="hidden">
+          <label for="order-address" class="field-label">Delivery Address *</label>
+          <input id="order-address" type="text" class="field-input" placeholder="Street address, Apt/Suite, City">
+        </div>
+
+        <div>
+          <label for="order-notes" class="field-label">Kitchen Notes (Optional)</label>
+          <textarea id="order-notes" rows="2" class="field-input" placeholder="Extra green chutney, utensils, gate code..."></textarea>
+        </div>
+
+        <p id="checkout-pay-note" class="cart-note-box">
+          Pay upon pickup at the restaurant. Your order total is calculated transparently below.
+        </p>
+      </form>
+    </div>
+
+    <div id="cart-drawer-footer" class="cart-drawer-footer hidden">
+      <div class="totals-list">
+        <div class="total-row">
+          <span>Subtotal</span>
+          <span id="cart-subtotal" class="tabular-nums">$0.00</span>
+        </div>
+        <div class="total-row">
+          <span>Estimated Tax (8.5%)</span>
+          <span id="cart-tax" class="tabular-nums">$0.00</span>
+        </div>
+        <div id="cart-delivery-row" class="total-row hidden">
+          <span>Delivery Fee</span>
+          <span id="cart-delivery-fee" class="tabular-nums">$4.99</span>
+        </div>
+        <div class="total-row grand">
+          <span>Total</span>
+          <span id="cart-total" class="tabular-nums">$0.00</span>
+        </div>
+      </div>
+
+      <button id="proceed-checkout-btn" type="button" class="btn btn-primary" style="width:100%; padding:0.9rem;">
+        Proceed to Order Summary
+      </button>
+      <button id="submit-order-btn" type="submit" form="checkout-form" class="btn btn-primary hidden" style="width:100%; padding:0.9rem;">
+        Place Order
+      </button>
+    </div>
+  </aside>
+
+  <!-- ======================================================================
+       ORDER CONFIRMATION MODAL
+       ====================================================================== -->
+  <div id="order-confirm-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-label="Order Confirmation">
+    <div class="modal-dialog">
+      <div class="modal-header-center">
+        <button id="close-order-confirm" type="button" class="icon-btn-dark close-abs no-print" aria-label="Close confirmation">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+          </svg>
+        </button>
+        <div class="modal-check-circle">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/>
+          </svg>
+        </div>
+        <span class="section-eyebrow light" style="font-size:0.68rem;">Order Sent to Paktia Kitchen</span>
+        <h3 id="confirm-customer-heading" style="font-family:var(--font-serif); font-size:1.65rem; margin-top:0.35rem;">Thank You!</h3>
+        <div class="order-num-pill tabular-nums">Order #<span id="confirm-order-number">PKT-0000</span></div>
+      </div>
+
+      <div id="order-confirm-body" class="modal-body"></div>
+
+      <div class="modal-footer row no-print">
+        <button id="print-receipt-btn" type="button" class="btn btn-outline-dark">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+            <path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/>
+            <rect x="6" y="14" width="12" height="8" rx="1"/>
+          </svg>
+          Print Receipt
+        </button>
+        <button id="done-order-confirm" type="button" class="btn btn-primary">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       GALLERY LIGHTBOX MODAL
+       ====================================================================== -->
+  <div id="lightbox-modal" class="modal-overlay lightbox-overlay no-print" role="dialog" aria-modal="true" aria-label="Gallery Photo Lightbox">
+    <button id="lightbox-close" type="button" class="lightbox-close" aria-label="Close gallery lightbox">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+      </svg>
+    </button>
+    <button id="lightbox-prev" type="button" class="lightbox-nav prev" aria-label="Previous photo">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="m15 18-6-6 6-6"/>
+      </svg>
+    </button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="">
+      <h3 id="lightbox-title"></h3>
+      <p id="lightbox-subtitle"></p>
+    </div>
+    <button id="lightbox-next" type="button" class="lightbox-nav next" aria-label="Next photo">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="m9 18 6-6-6-6"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- ======================================================================
+       WRITE A REVIEW MODAL
+       ====================================================================== -->
+  <div id="review-modal" class="modal-overlay no-print" role="dialog" aria-modal="true" aria-label="Share Your Experience">
+    <div class="modal-dialog">
+      <div class="modal-header-dark">
+        <div>
+          <h3>Share Your Experience</h3>
+          <p style="font-size:0.75rem; color:#D99B26; margin-top:0.15rem;">We treasure every word from our guests</p>
+        </div>
+        <button id="close-review-modal" type="button" class="icon-btn-dark" aria-label="Close review modal">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <div id="review-success-view" class="modal-body hidden" style="text-align:center; padding:3rem 1.5rem;">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#2E5A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin:0 auto 0.85rem;" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/>
+        </svg>
+        <h4 style="font-family:var(--font-serif); font-size:1.5rem; color:#1C1C1E;">Tashakor! Thank You</h4>
+        <p style="font-size:0.875rem; color:#5F584F; margin-top:0.4rem;">Your review has been published to our guestbook.</p>
+      </div>
+
+      <form id="review-form" class="modal-body form-stack" novalidate>
+        <div id="review-form-error" class="alert-error hidden" role="alert"></div>
+
+        <div>
+          <span class="field-label">Your Rating</span>
+          <div id="star-picker" class="star-picker" role="radiogroup" aria-label="Select rating"></div>
+        </div>
+
+        <div class="form-grid-2">
+          <div>
+            <label for="rev-name" class="field-label">Your Name *</label>
+            <input id="rev-name" type="text" class="field-input" placeholder="e.g., Samira Karimi" required>
+          </div>
+          <div>
+            <label for="rev-dish" class="field-label">Favorite Dish</label>
+            <input id="rev-dish" type="text" class="field-input" placeholder="e.g., Kabuli Pulao">
+          </div>
+        </div>
+
+        <div>
+          <label for="rev-role" class="field-label">Occasion / Label</label>
+          <input id="rev-role" type="text" class="field-input" placeholder="e.g., Family Dinner, First Visit">
+        </div>
+
+        <div>
+          <label for="rev-comment" class="field-label">Your Review *</label>
+          <textarea id="rev-comment" rows="3" class="field-input" placeholder="Tell us about your favorite flavors and hospitality..." required></textarea>
+        </div>
+
+        <button id="rev-submit-btn" type="submit" class="btn btn-primary" style="width:100%; padding:0.85rem;">Publish Review</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       RESERVATION LOOKUP MODAL
+       ====================================================================== -->
+  <div id="lookup-modal" class="modal-overlay no-print" role="dialog" aria-modal="true" aria-label="Find Your Reservation">
+    <div class="modal-dialog" style="max-width:26rem;">
+      <div class="modal-header-dark">
+        <h3>Find Your Reservation</h3>
+        <button id="close-lookup-modal" type="button" class="icon-btn-dark" aria-label="Close lookup modal">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <form id="lookup-form" class="lookup-form">
+          <input id="lookup-code-input" type="text" class="field-input" placeholder="e.g., RSV-K4821" style="text-transform:uppercase; letter-spacing:0.06em;">
+          <button id="lookup-submit-btn" type="submit" class="btn btn-primary" style="border-radius:var(--radius-md); padding:0.65rem 1.15rem;">Find</button>
+        </form>
+        <p id="lookup-error" class="field-error hidden" style="margin-top:0.65rem;"></p>
+        <div id="lookup-result" class="lookup-result hidden"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Standalone JavaScript -->
+  <script src="script.js" defer></script>
+</body>
+</html>
